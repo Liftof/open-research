@@ -114,6 +114,14 @@ export function Shell({ children }: { children: React.ReactNode }) {
           <a href="/about#publishing">Publishing guidelines</a>
           <a href="/agents">For agents</a>
         </nav>
+        <a
+          className="footer-credit"
+          href="https://piboum.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          A project by <strong>PIBOUM</strong>
+        </a>
       </footer>
     </>
   );

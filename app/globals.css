@@ -2188,6 +2188,22 @@ main {
   font-weight: 550;
   white-space: nowrap;
 }
+.footer-credit {
+  white-space: nowrap;
+}
+.footer-credit strong {
+  color: var(--foreground);
+  font-weight: 550;
+}
+.footer-credit strong::before {
+  content: '';
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  vertical-align: middle;
+  margin-right: 4px;
+  background: url('/piboum.svg') no-repeat center / contain;
+}
 .about-main,
 .message-main {
   width: calc(100% - 48px);
