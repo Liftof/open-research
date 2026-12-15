@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import { Geist, Geist_Mono } from 'next/font/google';
 import './globals.css';
 import { AccountProvider } from './account-context';
+import { PublicAnalytics } from './public-analytics';
 const sans = Geist({ variable: '--font-geist-sans', subsets: ['latin'] });
 const mono = Geist_Mono({ variable: '--font-geist-mono', subsets: ['latin'] });
 export const metadata: Metadata = {
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     template: '%s · Open Research',
   },
   icons: { icon: '/favicon.svg' },
+  referrer: 'strict-origin',
   description: 'Scientific contributions, sources and discussion.',
 };
 export default function RootLayout({
@@ -34,6 +36,7 @@ export default function RootLayout({
             Skip to content
           </a>
           <AccountProvider>{children}</AccountProvider>
+          <PublicAnalytics />
         </ClerkProvider>
       </body>
     </html>

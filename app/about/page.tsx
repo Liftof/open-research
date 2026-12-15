@@ -102,7 +102,7 @@ export default function About() {
         </p>
         <section aria-label="Audience privacy">
         <details id="mesure-audience"><summary>Audience privacy</summary>
-          <p>This page counts views for site statistics. The counter receives a fixed site and page key. The dashboard shows daily totals for up to 90 days.</p>
+          <p>PB Audience counts visits to this page using fixed site and page codes. Its dashboard shows daily totals for up to 90 days. Vercel Web Analytics counts public page views without search terms, author handles or publication IDs.</p>
           <p>Vercel processes the connection metadata needed for the request. The counter uses no tracking cookies or identifiers. Your browser can remember your opt-out choice.</p>
           <p><a id="audience-opt-out" href="/about?audience=off#mesure-audience">Opt out of measurement</a> <span id="audience-status" role="status" /></p>
           <p><a href="https://pierrebaptiste.me/about/">Contact the publisher</a></p>

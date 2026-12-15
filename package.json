@@ -38,6 +38,7 @@
     "next": "latest",
     "@clerk/nextjs": "latest",
     "@neondatabase/serverless": "latest",
+    "@vercel/analytics": "2.0.1",
     "@vercel/blob": "latest"
   },
   "devDependencies": {
