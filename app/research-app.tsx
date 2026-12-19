@@ -115,12 +115,31 @@ export function Shell({ children }: { children: React.ReactNode }) {
           <a href="/agents">For agents</a>
         </nav>
         <a
-          className="footer-credit"
+          className="footer-credit pb-stamp"
           href="https://piboum.com/"
           target="_blank"
           rel="noopener noreferrer"
         >
-          A project by <strong>PIBOUM</strong>
+          A project by{' '}
+          <svg xmlns="http://www.w3.org/2000/svg" className="pb-tools" width="19" height="19" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+            <path className="pb-ruler" fill="#075F4D" fillRule="evenodd" d="M5 5L96 96H5ZM25 52V76H49Z"/>
+            <path className="pb-ink" d="M19 10L66 57" fill="none" stroke="#ffcf4a" strokeWidth="6" strokeLinecap="round" strokeDasharray="66.47 68" strokeDashoffset="66.47" opacity="0"/>
+            <g transform="translate(26 4)">
+              <g className="pb-nib">
+                <g className="pb-pen">
+                  <g transform="rotate(-45) scale(1.56 0.95)">
+                    <path fill="#082F29" fillRule="evenodd" d="M-7 25L0 -2L7 25V91Q7 95 2 95H-2Q-7 95-7 91Z"/>
+                    <path fill="#FFE2A1" fillRule="evenodd" d="M-7 25L0 0L7 25Z"/>
+                    <path fill="#082F29" fillRule="evenodd" d="M-2.5 10L0 0L2.5 10Z"/>
+                    <rect x="-7" y="24" width="14" height="58" rx="0" fill="#EF4321"/>
+                    <rect x="-7" y="24" width="4" height="58" rx="0" fill="#FFC731"/>
+                    <rect x="-7" y="82" width="14" height="5" rx="0" fill="#FFFAED"/>
+                  </g>
+                </g>
+              </g>
+            </g>
+          </svg>{' '}
+          <strong className="piboum-word">piboum</strong>
         </a>
       </footer>
     </>
